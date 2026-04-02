@@ -1,0 +1,67 @@
+Genre_Name,BPM_Range,Suggested_Key,Primary_Mood,Secondary_Mood,Instruments_List,Energy_Level,Artist_Reference,Example_Artist
+Dark Trap,120-160,A-Minor,Dark,Aggressive,808 Slides;Strings;Synth Pad;Hi-Hats;Snare,High,Travis Scott Type,Travis Scott
+Boom Bap,85-110,A-Minor,Gritty,Nostalgic,Live Drums;Dusty Samples;Vinyl Crackle;Bass,Medium,DJ Premier Type,DJ Premier
+Lo-Fi Hip-Hop,60-85,C-Major,Chill,Peaceful,Jazz Samples;Vinyl Crackle;Soft Drums,Low,Nujabes Type,Nujabes
+Drill,130-150,C-Minor,Dark,Intense,Snappy Drums;Violin Stabs;Bell Chimes,High,UK Drill Type,Unknown T
+UK Drill,140-160,F-Minor,Dark,Aggressive,Fast Hi-Hats;Dark Bells;Snare Rolls,High,Unknown T Type,Unknown T
+Reggae,70-90,E-Minor,Groove,Peaceful,Guitars;Live Bass;Hand Drums;Vocals,Medium,Bob Marley Type,Bob Marley
+Reggaeton,80-110,A-Minor,Energetic,Groovy,Synthesizers;Electronic Drums;Bass,Medium-High,J Balvin Type,J Balvin
+Soul,60-90,F-Major,Emotional,Soulful,Hammond Organ;Live Strings;Live Drums;Vocals,Medium,Aretha Franklin Type,Aretha Franklin
+Funk,95-115,G-Minor,Groovy,Energetic,Clavinet;Syncopated Bass;Funky Drums,High,Parliament Funkadelic Type,Parliament Funkadelic
+Disco,110-130,E-Major,Euphoric,Groovy,Strings;Four-on-Floor Drums;Synthesizers,High,Bee Gees Type,Bee Gees
+Synthpop,95-120,D-Minor,Euphoric,Nostalgic,Analog Synths;Drum Machine;Synth Leads,Medium-High,Depeche Mode Type,Depeche Mode
+House,120-130,A-Major,Euphoric,Energetic,Four-on-Floor;Synth Pads;Piano,High,Carl Cox Type,Carl Cox
+Trance,130-150,B-Minor,Euphoric,Ethereal,Arpeggiated Synths;Piano;Synth Builds,High,Armin van Buuren Type,Armin van Buuren
+Trap,130-150,A-Minor,Aggressive,Dark,808 Bass;Hi-Hat Rolls;Snare,High,Future Type,Future
+Future Bass,110-130,C-Major,Euphoric,Ethereal,Bright Synths;Wobble Bass;Chop Chops,Medium-High,Lunice Type,Lunice
+Cloud Rap,70-95,G-Minor,Ethereal,Chill,Reverse Samples;Layered Vocals;Soft Drums,Low,Yung Lean Type,Yung Lean
+Phonk,110-130,F-Minor,Dark,Aggressive,Dusty Samples;Reverb Heavy;808s,Medium-High,DJ Screw Type,DJ Screw
+Plugg,130-150,C-Minor,Dark,Energetic,Distorted 808s;Snappy Drums;Minimalist,High,Pierre Bourne Type,Pierre Bourne
+Drill Soul,135-155,D-Minor,Emotional,Dark,Soulful Strings;Drill Drums;Atmospheric,High,Emotional Urban Type,Ski Mask
+Emo Rap,90-120,E-Minor,Emotional,Vulnerable,Reverb Heavy;Melancholic Synths;Soft Drums,Medium,Juice WRLD Type,Juice WRLD
+Trap Soul,90-110,A-Minor,Emotional,Dark,Upright Bass;808s;Atmospheric,Medium,Drake Type,Drake
+G-Funk,85-115,F-Minor,Groovy,Euphoric,Synth Pads;Wah-Wah Guitars;Funky Bass,Medium-High,Warren G Type,Warren G
+Boom Trap,130-150,A-Minor,Aggressive,Dark,Live Drums;808 Bass;Acoustic Guitars,High,808 Mafia Type,TM88
+Afrobeat,90-110,D-Minor,Groovy,Energetic,Live Brass;Congas;Talking Drum;Guitar,High,Fela Kuti Type,Fela Kuti
+Afro-Trap,120-140,E-Minor,Energetic,Groovy,Afro Drums;808s;Talking Drums,High,Wizkid Type,Wizkid
+Reggaeton Trap,90-110,A-Minor,Energetic,Groovy,Dembow Rhythm;808 Bass;Trap Drums,Medium-High,Bad Bunny Type,Bad Bunny
+Latin Trap,85-110,C-Minor,Energetic,Aggressive,Reggaeton Bass;Trap Drums;Synthesizers,Medium-High,Anuel AA Type,Anuel AA
+Bounce,120-140,G-Minor,Energetic,Euphoric,Electronic Drums;Brass Stabs;Synths,High,Big Freedia Type,Big Freedia
+Jersey Club,140-160,E-Minor,Energetic,Experimental,Glitch Elements;Fast Drums;Chops,High,R.Kelly Type,Kingdom
+Hyperpop,120-160,Variable,Chaotic,Experimental,Distorted Synths;Glitch;Hi-Pitched Vocals,High,100 gecs Type,100 gecs
+Bedroom Pop,95-120,Variable,Intimate,Vulnerable,Lo-Fi Drums;Bedroom Production;Reverb,Low,Clairo Type,Clairo
+Indie Rock,110-140,D-Major,Euphoric,Energetic,Jangly Guitars;Live Drums;Indie Synths,Medium-High,Arctic Monkeys Type,Arctic Monkeys
+Power Ballad,70-100,A-Major,Euphoric,Romantic,Full Orchestra;Synths;Live Vocals,Medium,Bon Jovi Type,Bon Jovi
+Epic Orchestra,60-120,C-Minor,Epic,Grand,Full Orchestra;Choir;Strings;Brass,High,Hans Zimmer Type,Hans Zimmer
+Dark Ambient,30-80,Variable,Dark,Mysterious,Drones;Reverb;Dark Textures,Low,Lustmord Type,Lustmord
+Cinematic Trap,120-150,A-Minor,Dark,Cinematic,808s;Orchestral Strings;Reverb,High,Travis Scott Type,Travis Scott
+Plugg Soul,120-140,D-Minor,Emotional,Dark,Distorted 808s;Soulful Samples;Atmospheric,Medium,Pierre Bourne Type,Pierre Bourne
+Jazz Rap,90-110,G-Minor,Chill,Sophisticated,Jazz Samples;Live Drums;Upright Bass,Medium,A Tribe Called Quest Type,A Tribe Called Quest
+Dub,90-110,E-Minor,Mysterious,Ethereal,Heavy Reverb;Dub Plates;Bass,Low,King Tubby Type,King Tubby
+Lo-Fi Beats,65-95,C-Major,Chill,Peaceful,Vinyl Crackle;Soft Drums;Jazz Samples,Low,Chillhop Type,Chill Beats
+Chillhop,85-105,A-Major,Chill,Peaceful,Jazz Samples;Organic Drums;Piano,Low,Pomo Type,Pomo
+Dark Synthwave,100-120,B-Minor,Dark,Nostalgic,Analog Synths;Synth Bass;Electronic Drums,Medium,Perturbator Type,Perturbator
+Vaporwave,80-100,Variable,Ethereal,Nostalgic,Slowed Samples;Reverb;Aesthetic,Low,Vektroid Type,Vektroid
+Glitch,110-150,Variable,Experimental,Chaotic,Glitch Elements;Chopped Samples;Digital Artifacts,Medium,Autechre Type,Autechre
+IDM,90-160,Variable,Mysterious,Experimental,Complex Rhythms;Synths;Arpeggios,Medium,Aphex Twin Type,Aphex Twin
+Grime,140-180,F-Minor,Aggressive,Dark,Fast Drums;MCs;Dark Atmospheres,High,Wiley Type,Wiley
+Garage,130-150,D-Minor,Energetic,Euphoric,Bouncy Drums;Vocal Chops;Chopped Samples,High,UK Garage Type,Caliber
+Dubstep,130-150,F-Minor,Aggressive,Dark,Wobble Bass;Dark Synths;Subs,High,Skrillex Type,Skrillex
+Drum and Bass,150-180,C-Minor,Energetic,Aggressive,Fast Breakbeats;Sub Bass;Chopped Samples,High,Calibre Type,Calibre
+Liquid Funk,110-150,A-Minor,Chill,Sophisticated,Smooth Strings;Jazzy Drums;Atmospheric,Medium,LTJ Bukem Type,LTJ Bukem
+EDM,120-140,Variable,Euphoric,Energetic,Festival Synths;Bright Samples;Build Ups,High,David Guetta Type,David Guetta
+Festival Trap,130-150,A-Minor,Euphoric,Energetic,Bright Synths;808s;Percussion Fills,High,Marshmello Type,Marshmello
+Gospel,80-120,C-Major,Euphoric,Spiritual,Organ;Live Choir;Hand Claps;Vocals,High,Mahalia Jackson Type,Mahalia Jackson
+Blues,60-100,E-Minor,Emotional,Soulful,Electric Guitar;Upright Bass;Live Drums,Medium,B.B. King Type,B.B. King
+Rock,100-130,E-Minor,Energetic,Aggressive,Live Guitars;Live Drums;Vocals,High,Led Zeppelin Type,Led Zeppelin
+Synthwave,95-125,A-Minor,Nostalgic,Ethereal,Analog Synths;Synth Bass;Drum Machine,Medium,The Midnight Type,The Midnight
+Retrowave,100-120,C-Minor,Nostalgic,Euphoric,80s Synths;Retro Drum Machine;Reverb,Medium,Kavinsky Type,Kavinsky
+Trap Latin,85-110,F-Minor,Energetic,Groovy,Latin Percussion;Trap Drums;Synthesizers,Medium-High,Bad Bunny Type,Bad Bunny
+Dembow,90-110,A-Minor,Energetic,Groovy,Rhythm-Focused;Synthesizers;Percussion,Medium,Grupo Manía Type,Grupo Manía
+Cloud Soul,80-100,G-Minor,Ethereal,Emotional,Ethereal Samples;Soul Vocals;Soft Drums,Medium,SZA Type,SZA
+Trap Metal,140-170,C-Minor,Aggressive,Dark,Heavy Guitars;Trap Drums;808s,High,Scarlxrd Type,Scarlxrd
+Punk Trap,130-160,F-Minor,Aggressive,Dark,Distorted Guitars;Trap Drums;Glitch,High,Lil Pump Type,Lil Pump
+Psychedelic Trap,110-140,D-Minor,Dark,Ethereal,Psychedelic Samples;808s;Atmospheric,Medium-High,Travis Scott Type,Travis Scott
+Dancehall,80-110,E-Minor,Energetic,Euphoric,Synths;Percussion;Bass,High,Sean Paul Type,Sean Paul
+Dubstep Soul,130-160,G-Minor,Emotional,Dark,Wobble Bass;Soulful Vocals;Dark Atmospheres,High,James Blake Type,James Blake
+Ambient,30-80,Variable,Peaceful,Ethereal,Pads;Drones;Environmental Sounds,Low,Brian Eno Type,Brian Eno

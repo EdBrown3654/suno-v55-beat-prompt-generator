@@ -1,0 +1,68 @@
+Genre,Subgenre,Era,BPM_Min,BPM_Max,Key_Example,Mood_Primary,Mood_Secondary,Sound_Tags,Instruments,Artist_Type,Energy_Level,Character,Typical_Sounds
+Dark Trap,Dark Trap,2010s,120,160,A-Minor,Dark,Aggressive,808 heavy,808 Slides;Strings;Synth Pad;Hi-Hats;Snare,Travis Scott Type,High,Cinematic yet Gritty,Deep 808 bass with orchestral strings
+Boom Bap,Boom Bap,1990s,85,110,A-Minor,Gritty,Nostalgic,Dusty Samples,Live Drums;Dusty Samples;Vinyl Crackle;Bass,DJ Premier Type,Medium,Raw yet Polished,Snappy drums with vinyl texture
+Lo-Fi Hip-Hop,Lo-Fi Hip-Hop,2010s,60,85,C-Major,Chill,Peaceful,Dusty Samples,Jazz Samples;Vinyl Crackle;Soft Drums,Nujabes Type,Low,Relaxed Nostalgia,Dusty loops with soft percussion
+Drill,Drill,2010s,130,150,C-Minor,Dark,Intense,Minimal,Snappy Drums;Violin Stabs;Bell Chimes,UK Drill Type,High,Atmospheric Menace,Fast hi-hats with sparse drums
+UK Drill,UK Drill,2010s,140,160,F-Minor,Dark,Aggressive,Minimal,Fast Hi-Hats;Dark Bells;Snare Rolls,Unknown T Type,High,Cold Precision,Rapid-fire hi-hats with dark atmosphere
+Reggae,Reggae,1970s,70,90,E-Minor,Groove,Peaceful,Organic,Guitars;Live Bass;Hand Drums;Vocals,Bob Marley Type,Medium,Laid-back Vibes,Offbeat guitars with deep reggae bass
+Reggaeton,Reggaeton,2000s,80,110,A-Minor,Energetic,Groovy,Urban,Synthesizers;Electronic Drums;Bass,J Balvin Type,Medium-High,Modern Latin Pulse,Dembow rhythm with trap elements
+Soul,Soul,1950s-60s,60,90,F-Major,Emotional,Soulful,Organic,Hammond Organ;Live Strings;Live Drums;Vocals,Aretha Franklin Type,Medium,Warm Authenticity,Warm organ with soulful vocals
+Funk,Funk,1970s,95,115,G-Minor,Groovy,Energetic,Syncopated,Clavinet;Syncopated Bass;Funky Drums,Parliament Funkadelic Type,High,Raw Groove,Syncopated bass lines with tight rhythm
+Disco,Disco,1970s,110,130,E-Major,Euphoric,Groovy,Dance,Strings;Four-on-Floor Drums;Synthesizers,Bee Gees Type,High,Danceable Euphoria,Four-on-the-floor with lush strings
+Synthpop,Synthpop,1980s,95,120,D-Minor,Euphoric,Nostalgic,Synthetic,Analog Synths;Drum Machine;Synth Leads,Depeche Mode Type,Medium-High,Dreamy Electronic,Analog synths with drum machines
+House,House,1990s,120,130,A-Major,Euphoric,Energetic,Electronic,Four-on-Floor;Synth Pads;Piano,Carl Cox Type,High,Hypnotic Groove,Deep house foundation with builds
+Trance,Trance,1990s,130,150,B-Minor,Euphoric,Ethereal,Electronic,Arpeggiated Synths;Piano;Synth Builds,Armin van Buuren Type,High,Uplifting Buildup,Breakdowns and epic builds
+Trap,Trap,2010s,130,150,A-Minor,Aggressive,Dark,808,808 Bass;Hi-Hat Rolls;Snare,Future Type,High,Modern Aggression,Heavy 808s with rapid hi-hats
+Future Bass,Future Bass,2010s,110,130,C-Major,Euphoric,Ethereal,Bright,Bright Synths;Wobble Bass;Chop Chops,Lunice Type,Medium-High,Modern Dreamy,Bright synths with heavy bass
+Cloud Rap,Cloud Rap,2010s,70,95,G-Minor,Ethereal,Chill,Atmospheric,Reverse Samples;Layered Vocals;Soft Drums,Yung Lean Type,Low,Dreamy Detachment,Ethereal samples with breathy vocals
+Phonk,Phonk,2010s,110,130,F-Minor,Dark,Aggressive,Dusty,Dusty Samples;Reverb Heavy;808s,DJ Screw Type,Medium-High,Atmospheric Darkness,Chopped soul samples with deep reverb
+Plugg,Plugg,2020s,130,150,C-Minor,Dark,Energetic,Minimal,Distorted 808s;Snappy Drums;Minimalist,Pierre Bourne Type,High,Dark Minimalism,Distorted bass with clean drums
+Drill Soul,Drill Soul,2010s,135,155,D-Minor,Emotional,Dark,Soulful,Soulful Strings;Drill Drums;Atmospheric,Emotional Urban Type,High,Introspective Intensity,Emotional samples over drill beats
+Emo Rap,Emo Rap,2010s,90,120,E-Minor,Emotional,Vulnerable,Atmospheric,Reverb Heavy;Melancholic Synths;Soft Drums,Juice WRLD Type,Medium,Vulnerable Melancholy,Reverb-drenched beats with emotional synths
+Trap Soul,Trap Soul,2010s,90,110,A-Minor,Emotional,Dark,Soulful,Upright Bass;808s;Atmospheric,Drake Type,Medium,Introspective Groove,Soulful strings with trap drums
+G-Funk,G-Funk,1990s,85,115,F-Minor,Groovy,Euphoric,Synth-Heavy,Synth Pads;Wah-Wah Guitars;Funky Bass,Warren G Type,Medium-High,Smooth California Groove,Smooth synth pads with funky rhythm
+Boom Trap,Boom Trap,2010s,130,150,A-Minor,Aggressive,Dark,808,Live Drums;808 Bass;Acoustic Guitars,808 Mafia Type,High,Raw Intensity,Raw acoustic elements with trap drums
+Afrobeat,Afrobeat,1970s,90,110,D-Minor,Groovy,Energetic,Rhythmic,Live Brass;Congas;Talking Drum;Guitar,Fela Kuti Type,High,Communal Energy,Complex polyrhythmic patterns
+Afro-Trap,Afro-Trap,2010s,120,140,E-Minor,Energetic,Groovy,Hybrid,Afro Drums;808s;Talking Drums,Wizkid Type,High,Modern African Pulse,Afro percussion with trap drums
+Reggaeton Trap,Reggaeton Trap,2010s,90,110,A-Minor,Energetic,Groovy,Urban,Dembow Rhythm;808 Bass;Trap Drums,Bad Bunny Type,Medium-High,Latin Trap Fusion,Dembow with trap elements
+Latin Trap,Latin Trap,2010s,85,110,C-Minor,Energetic,Aggressive,Latin,Reggaeton Bass;Trap Drums;Synthesizers,Anuel AA Type,Medium-High,Urban Latin,Reggaeton beats with trap hi-hats
+Bounce,Bounce,1990s-2000s,120,140,G-Minor,Energetic,Euphoric,Bounce Rhythm,Electronic Drums;Brass Stabs;Synths,Big Freedia Type,High,Joyful Chaos,Energetic bounce patterns
+Jersey Club,Jersey Club,2010s,140,160,E-Minor,Energetic,Experimental,Glitchy,Glitch Elements;Fast Drums;Chops,R.Kelly Type,High,Chaotic Energy,Rapid chops and glitch rhythms
+Hyperpop,Hyperpop,2020s,120,160,Variable,Chaotic,Experimental,Distorted,Distorted Synths;Glitch;Hi-Pitched Vocals,100 gecs Type,High,Chaotic Euphoria,Distorted synths with squeaky vocals
+Bedroom Pop,Bedroom Pop,2020s,95,120,Variable,Intimate,Vulnerable,Lo-Fi,Lo-Fi Drums;Bedroom Production;Reverb,Clairo Type,Low,Intimate Nostalgia,Home recording aesthetic with reverb
+Indie Rock,Indie Rock,2000s,110,140,D-Major,Euphoric,Energetic,Jangly,Jangly Guitars;Live Drums;Indie Synths,Arctic Monkeys Type,Medium-High,Indie Authenticity,Jangly guitars with energetic drums
+Power Ballad,Power Ballad,1980s,70,100,A-Major,Euphoric,Romantic,Orchestral,Full Orchestra;Synths;Live Vocals,Bon Jovi Type,Medium,Epic Romance,Big choruses with orchestral swells
+Epic Orchestra,Epic Orchestra,Cinematic,60,120,C-Minor,Epic,Grand,Orchestral,Full Orchestra;Choir;Strings;Brass,Hans Zimmer Type,High,Cinematic Grandeur,Grand orchestral swells with drama
+Dark Ambient,Dark Ambient,Cinematic,30,80,Variable,Dark,Mysterious,Atmospheric,Drones;Reverb;Dark Textures,Lustmord Type,Low,Hypnotic Dread,Layered drones and dark atmosphere
+Cinematic Trap,Cinematic Trap,2010s,120,150,A-Minor,Dark,Cinematic,Orchestral,808s;Orchestral Strings;Reverb,Travis Scott Type,High,Cinematic Intensity,808s with orchestral arrangements
+Plugg Soul,Plugg Soul,2020s,120,140,D-Minor,Emotional,Dark,Soulful,Distorted 808s;Soulful Samples;Atmospheric,Pierre Bourne Type,Medium,Dark Soul,Distorted bass with soulful samples
+Jazz Rap,Jazz Rap,1990s,90,110,G-Minor,Chill,Sophisticated,Jazz,Jazz Samples;Live Drums;Upright Bass,A Tribe Called Quest Type,Medium,Sophisticated Chill,Jazz samples with hip-hop rhythm
+Dub,Dub,1970s,90,110,E-Minor,Mysterious,Ethereal,Reverb Heavy,Heavy Reverb;Dub Plates;Bass,King Tubby Type,Low,Spacious Echo,Deep reggae dub aesthetic
+Lo-Fi Beats,Lo-Fi Beats,2010s,65,95,C-Major,Chill,Peaceful,Dusty,Vinyl Crackle;Soft Drums;Jazz Samples,Chillhop Type,Low,Nostalgic Comfort,Vinyl-heavy with soft beats
+Chillhop,Chillhop,2010s,85,105,A-Major,Chill,Peaceful,Jazzzy,Jazz Samples;Organic Drums;Piano,Pomo Type,Low,Relaxing Jazz Fusion,Jazz blended with hip-hop
+Dark Synthwave,Dark Synthwave,1980s,100,120,B-Minor,Dark,Nostalgic,Synth-Heavy,Analog Synths;Synth Bass;Electronic Drums,Perturbator Type,Medium,Nostalgic Darkness,Analog synths with dark atmospheres
+Vaporwave,Vaporwave,2010s,80,100,Variable,Ethereal,Nostalgic,Retro,Slowed Samples;Reverb;Aesthetic,Vektroid Type,Low,Surreal Nostalgia,Slowed samples with excessive reverb
+Glitch,Glitch,2000s,110,150,Variable,Experimental,Chaotic,Glitchy,Glitch Elements;Chopped Samples;Digital Artifacts,Autechre Type,Medium,Digital Chaos,Algorithmic glitch patterns
+IDM,IDM,1990s,90,160,Variable,Mysterious,Experimental,Complex,Complex Rhythms;Synths;Arpeggios,Aphex Twin Type,Medium,Intellectual Complexity,Complex rhythmic patterns
+Grime,Grime,2000s,140,180,F-Minor,Aggressive,Dark,Urban,Fast Drums;MCs;Dark Atmospheres,Wiley Type,High,Urban Aggression,Rapid delivery over dark beats
+Garage,Garage,1990s,130,150,D-Minor,Energetic,Euphoric,Bouncy,Bouncy Drums;Vocal Chops;Chopped Samples,UK Garage Type,High,Euphoric Energy,Fast hi-hats with vocal chops
+Dubstep,Dubstep,2000s,130,150,F-Minor,Aggressive,Dark,Electronic,Wobble Bass;Dark Synths;Subs,Skrillex Type,High,Aggressive Electronics,Heavy bass wobbles
+Drum and Bass,Drum and Bass,1990s,150,180,C-Minor,Energetic,Aggressive,Fast,Fast Breakbeats;Sub Bass;Chopped Samples,Calibre Type,High,Rapid Intensity,Fast breakbeats with heavy bass
+Liquid Funk,Liquid Funk,1990s,110,150,A-Minor,Chill,Sophisticated,Jazz,Smooth Strings;Jazzy Drums;Atmospheric,LTJ Bukem Type,Medium,Sophisticated Groove,Jazzy rhythms with smooth elements
+EDM,EDM,2010s,120,140,Variable,Euphoric,Energetic,Electronic,Festival Synths;Bright Samples;Build Ups,David Guetta Type,High,Euphoric Energy,High-energy synths and buildups
+Festival Trap,Festival Trap,2010s,130,150,A-Minor,Euphoric,Energetic,Bright,Bright Synths;808s;Percussion Fills,Marshmello Type,High,Euphoric Intensity,Bright elements with trap drums
+Gospel,Gospel,1950s-60s,80,120,C-Major,Euphoric,Spiritual,Soulful,Organ;Live Choir;Hand Claps;Vocals,Mahalia Jackson Type,High,Spiritual Elevation,Warm organ with uplifting vocals
+Blues,Blues,1950s,60,100,E-Minor,Emotional,Soulful,Organic,Electric Guitar;Upright Bass;Live Drums,B.B. King Type,Medium,Authentic Sorrow,Raw guitar with soulful expression
+Rock,Rock,1970s-80s,100,130,E-Minor,Energetic,Aggressive,Guitar,Live Guitars;Live Drums;Vocals,Led Zeppelin Type,High,Raw Power,Distorted guitars with powerful drums
+Synthwave,Synthwave,1980s,95,125,A-Minor,Nostalgic,Ethereal,Synth-Heavy,Analog Synths;Synth Bass;Drum Machine,The Midnight Type,Medium,Nostalgic Dreams,Retro synths with cinematic flair
+Retrowave,Retrowave,1980s,100,120,C-Minor,Nostalgic,Euphoric,Retro,80s Synths;Retro Drum Machine;Reverb,Kavinsky Type,Medium,Retro Euphoria,Heavy 80s aesthetic
+Trap Latin,Trap Latin,2010s,85,110,F-Minor,Energetic,Groovy,Latin,Latin Percussion;Trap Drums;Synthesizers,Bad Bunny Type,Medium-High,Urban Latin,Latin drums with trap beats
+Dembow,Dembow,1990s,90,110,A-Minor,Energetic,Groovy,Rhythmic,Rhythm-Focused;Synthesizers;Percussion,Grupo Manía Type,Medium,Danceable Pulse,Distinctive dembow rhythm pattern
+Cloud Soul,Cloud Soul,2010s,80,100,G-Minor,Ethereal,Emotional,Atmospheric,Ethereal Samples;Soul Vocals;Soft Drums,SZA Type,Medium,Dreamy Soul,Cloud rap meets soul vocals
+Trap Metal,Trap Metal,2010s,140,170,C-Minor,Aggressive,Dark,Metal,Heavy Guitars;Trap Drums;808s,Scarlxrd Type,High,Aggressive Chaos,Metal guitars over trap beats
+Punk Trap,Punk Trap,2010s,130,160,F-Minor,Aggressive,Dark,Chaotic,Distorted Guitars;Trap Drums;Glitch,Lil Pump Type,High,Chaotic Rebellion,Punk aesthetics with trap rhythm
+Psychedelic Trap,Psychedelic Trap,2010s,110,140,D-Minor,Dark,Ethereal,Psychedelic,Psychedelic Samples;808s;Atmospheric,Travis Scott Type,Medium-High,Trippy Darkness,Psychedelic textures over trap
+Dancehall,Dancehall,1980s-90s,80,110,E-Minor,Energetic,Euphoric,Caribbean,Synths;Percussion;Bass,Sean Paul Type,High,Tropical Energy,Caribbean rhythm patterns
+Dubstep Soul,Dubstep Soul,2010s,130,160,G-Minor,Emotional,Dark,Wobble,Wobble Bass;Soulful Vocals;Dark Atmospheres,James Blake Type,High,Emotional Electronics,Soul vocals over dubstep drops
+Ambient,Ambient,1980s,30,80,Variable,Peaceful,Ethereal,Atmospheric,Pads;Drones;Environmental Sounds,Brian Eno Type,Low,Sonic Atmosphere,Spacious soundscapes
+Experimental,Experimental,2000s-20s,Variable,Variable,Variable,Chaotic,Mysterious,Unpredictable,Any Elements Mixed,Experimental Artists Type,Variable,Boundary Breaking,Unconventional combinations

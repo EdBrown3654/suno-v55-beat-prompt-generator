@@ -1,0 +1,131 @@
+Genre,Subgenre,BPM_Range,Primary_Characteristics,Mood,Influence_Artists,Key_Examples,Mixing_Style,Best_For,Status
+Boom Bap,Classic,88-92,Jazz Piano + Vinyl + Upright Bass,Oldschool + Chill,Nas + ATCQ + DJ Premier,BB001-BB016,Warm vintage,Freestyle + Storytelling,COMPLETE
+Boom Bap,Jazz-Influenced,86-90,Jazz Guitar + Rhodes + Strings,Relaxed + Melodic,A Tribe Called Quest,BB002 + BB006,Smooth jazzy,Chill + Storytelling,COMPLETE
+Boom Bap,Hard,90-94,Brass + Strings + Dark Synths,Intense + Raw,Wu-Tang Clan,BB003 + BB005,Aggressive raw,Freestyle + Battle,COMPLETE
+Boom Bap,LoFi,81-89,LoFi Keys + Vinyl Crackle,Chill + Vintage,J Dilla,BB004,Lo-fi vintage,Study + Chill,COMPLETE
+Boom Bap,Underground,84-90,Dark Piano + Synth Pad,Dark + Raw,MF DOOM,BB005,Dark atmospheric,Storytelling,COMPLETE
+Boom Bap,Soul-Influenced,87-91,Soul Samples + Vocal Chops,Emotional + Melodic,Pete Rock,BB006,Warm soul-focused,Storytelling + Chill,COMPLETE
+Boom Bap,Modern,88-94,Piano + Strings + Modern Synth,Energetic + Modern,Joey Bada$$,BB007,Modern punchy,Club + Performance,COMPLETE
+Boom Bap,Soulful,84-88,Soul Piano + Orchestral Strings,Melancholic + Soulful,Nujabes,BB008,Warm soulful,Album + Storytelling,COMPLETE
+Boom Bap,Golden Era,86-92,Sample Loop + Vinyl Crackle,Nostalgic + Classic,DJ Premier,BB009,Classic golden era,Freestyle + Battle,COMPLETE
+Boom Bap,Conscious,86-90,Strings + Piano + Pad,Introspective + Conscious,Common,BB010,Introspective conscious,Storytelling,COMPLETE
+Boom Bap,Funk,89-93,Funk Bass + Clavinet + Strings,Groovy + Funky,Pete Rock & C.L. Smooth,BB011,Funky groovy,Club + Freestyle,COMPLETE
+Boom Bap,Cinematic,84-90,Orchestral Strings + Brass,Cinematic + Grand,Large Professor,BB012,Cinematic orchestral,Album + Cinematic,COMPLETE
+Boom Bap,East Coast Classic,87-93,Dark Sample + Strings,Dark + Raw,Rakim,BB013,Dark raw,Freestyle,WIP
+Boom Bap,West Coast,88-92,G-Funk Samples + Smooth Keys,Groovy + Smooth,DJ Quik,BB014,G-Funk smooth,Club + Chill,IDEA
+Boom Bap,Abstract,NA,Abstract Sample + Atonal Strings,Experimental + Abstract,Madlib,BB015,Glitch effects,Album,IDEA
+Boom Bap,Fusion,NA,Piano + Jazz + Electronic Synth,Futuristic + Fusion,Robert Glasper,BB016,Reverb → EQ → Comp,Album + Club,IDEA
+Drill,UK,135-145,Dark Piano + Choir Pads,Dark + Aggressive,Central Cee,DRL001,Professional dark,Freestyle + YouTube,COMPLETE
+Drill,Brooklyn,139-145,Strings + Vocal Chops + Synth Brass,Energetic + Club,Pop Smoke,DRL002,Punchy club,Club + Performance,COMPLETE
+Drill,Melodic,136-140,Guitar + Soft Pads + Synth Strings,Melancholic + Emotional,Lil Tjay,DRL003,Warm emotional,Storytelling + Albums,COMPLETE
+Drill,Dark,136-144,Horror Piano + Dark FX,Sinister + Cinematic,Unknown T,DRL004,Dark atmospheric,Freestyle + Cinematic,COMPLETE
+Drill,Rage,148-152,Distorted Synths + Impact Sounds,Intense + Futuristic,Unknown,DRL005,Loud aggressive,Club + Battle Rap,COMPLETE
+Drill,Melodic UK,136-142,Soft Strings + Piano Pads,Melancholic + Atmospheric,Dave,DRL006,Warm emotional,Storytelling + Albums,WIP
+Trap,Dark,135-145,Bell Melody + Dark Pad,Dark + Aggressive,21 Savage,TRP001,Dark professional,Freestyle + YouTube,COMPLETE
+Trap,Melodic,147-153,Piano + Synth Pads + Strings,Emotional + Melodic,Roddy Ricch,TRP002,Warm emotional,Storytelling + Albums,COMPLETE
+Trap,Guitar,141-149,Electric Guitar + Synth Bass,Energetic + Modern,Lil Baby,TRP003,Modern punchy,YouTube + Club,COMPLETE
+Trap,Space,145-151,Ambient Synths + Ethereal Pads,Mysterious + Futuristic,Travis Scott,TRP004,Spacious atmospheric,Album + Vibe,COMPLETE
+Trap,Hard,140-144,Brass Stabs + Distorted Synths,Intense + Hard,Future,TRP005,Aggressive loud,Club,COMPLETE
+Trap,Cinematic,NA,Orchestral Strings + Dark Synths,Dark + Cinematic,Hans Zimmer,TRP006,Orchestral dark,Film + Cinematic,IDEA
+East Coast,Classic Boom Bap,87-93,Jazz Piano + Vinyl FX,Chill + Oldschool,Nas,EC001,Warm vintage,Freestyle + Storytelling,COMPLETE
+East Coast,Hardcore,90-94,Brass + Strings + Piano,Intense + Raw,Wu-Tang Clan,EC002,Aggressive raw,Freestyle + Battle,COMPLETE
+East Coast,Jazz-Influenced,86-90,Jazz Guitar + Rhodes Piano,Relaxed + Melodic,A Tribe Called Quest,EC003,Smooth jazzy,Chill + Storytelling,COMPLETE
+East Coast,LoFi,81-89,LoFi Keys + Vinyl Crackle,Chill + Vintage,J Dilla,EC004,Lo-fi vintage,Study + Chill,COMPLETE
+East Coast,Modern,92-98,Piano + Strings + Modern Synth,Energetic + Modern,Joey Bada$$,EC005,Modern punchy,Club + YouTube,COMPLETE
+East Coast,Soul-Influenced,87-91,Soul Samples + Vocal Chops,Emotional + Melodic,Pete Rock,EC006,Warm soul-focused,Storytelling + Chill,COMPLETE
+East Coast,Hardcore Trap,138-142,Distorted Synths + Bells,Intense + Hard,Jadakiss,EC007,Aggressive modern,YouTube + Club,COMPLETE
+East Coast,Underground,90-96,Dark Piano + Synth Pad,Dark + Raw,MF DOOM,EC008,Dark atmospheric,Storytelling,COMPLETE
+East Coast,Golden Era,88-94,Sample Loop + Vinyl Crackle,Nostalgic + Classic,The Notorious B.I.G.,EC009,Classic golden era,Freestyle + Battle,COMPLETE
+East Coast,Conscious,86-90,Strings + Piano + Pad,Introspective + Conscious,Common,EC010,Introspective conscious,Storytelling,COMPLETE
+East Coast,Grimy,92-96,Dark Synths + Distorted Bass,Gritty + Street,Nas (Grimy),EC011,Grimy street,Freestyle + Battle,COMPLETE
+East Coast,Fusion,90-94,Jazz + Piano + Modern Synth,Sophisticated + Fusion,Black Sheep,EC012,Sophisticated fusion,Album + Club,COMPLETE
+East Coast,Brooklyn Boom Bap,88-92,Vinyl Samples + Piano,Nostalgic + Authentic,Mos Def,EC013,Brooklyn authentic,Freestyle + Storytelling,WIP
+East Coast,Trap Fusion,123-127,Trap 808s + Jazz Strings,Modern + Fusion,Vince Staples,EC014,Fusion trap,Club + YouTube,WIP
+East Coast,Queens Boom Bap,NA,Queens Elements + Piano,Authentic + Classic,Nas (Queens),EC015,Vintage boom bap,Album + Freestyle,IDEA
+East Coast,Neo-East Coast,NA,Contemporary Synths,Contemporary + Future,Kendrick Lamar,EC016,Contemporary modern,Album + Experimental,IDEA
+West Coast,G-Funk,92-98,Synth Pads + Funky Guitar,Smooth + Chill,Dr. Dre,WC001,Warm G-Funk,Freestyle + Chill,COMPLETE
+West Coast,Gangsta Rap,88-92,Brass + Piano + Synth,Dark + Aggressive,Snoop Dogg,WC002,Dark gangsta,Freestyle + Club,COMPLETE
+West Coast,Modern,97-103,Synth Leads + Pads + Strings,Energetic + Modern,Kendrick Lamar,WC003,Modern West Coast,Club + YouTube,COMPLETE
+West Coast,Hyphy,103-107,Bells + Synths + Brass,Hype + Party,E-40,WC004,Hyphy bouncy,Party + Freestyle,COMPLETE
+West Coast,LoFi,82-88,LoFi Keys + Pads + Vinyl,Chill + Vintage,Nujabes,WC005,Vintage lo-fi,Chill + Storytelling,COMPLETE
+West Coast,Funky Boom Bap,90-94,Funk Guitar + Keys,Fun + Melodic,Ice Cube,WC006,Funky melodic,Freestyle + Chill,COMPLETE
+West Coast,Electro,98-102,Synth Leads + FX + Strings,Energetic + Modern,Dr. Dre,WC007,Electro modern,Club + Performance,COMPLETE
+West Coast,Smooth G-Funk,85-91,Smooth Synths + String Pads,Romantic + Smooth,DJ Quik,WC008,Smooth romantic,Storytelling + Chill,COMPLETE
+West Coast,Boom Bap,92-96,Jazz Samples + Piano,Chill + Classic,The Alkaholik,WC009,Classic boom bap,Freestyle + Album,COMPLETE
+West Coast,Party,107-109,Party Synths + Bells + Brass,Party + Energetic,Too Short,WC010,Party energetic,Party + Club,COMPLETE
+West Coast,Conscious,90-94,Jazz Strings + Piano,Thoughtful + Conscious,De La Soul,WC011,Conscious thoughtful,Storytelling + Album,COMPLETE
+West Coast,TripHop,87-93,Psychedelic Synths + Strings,Mysterious + Psychedelic,Tha Alkaholik,WC012,Psychedelic trippy,Album + Experimental,COMPLETE
+West Coast,Underground,93-97,Dark Synths + Sample Loops,Dark + Underground,WC Connection,WC013,Underground dark,Freestyle + Storytelling,WIP
+West Coast,Cali Trap,128-132,Trap Synths + 808s,Aggressive + Modern,Vince Staples,WC014,Modern trap,Club + YouTube,WIP
+West Coast,Boom Bap Fusion,NA,Boom Bap + Modern Synths,Sophisticated + Fusion,Black Sheep,WC015,Vintage + modern,Album + Club,IDEA
+West Coast,West Coast Redux,NA,Contemporary Synths,Contemporary + Future,Flying Lotus,WC016,Contemporary modern,Album + Experimental,IDEA
+Down South,Classic Dirty South,67-73,Synth + Brass + Organ,Chill + Raw,OutKast,DS001,Warm southern,Freestyle + Storytelling,COMPLETE
+Down South,Trap Southern,138-142,Bells + Pads + Synth,Aggressive + Club,T.I.,DS002,Club mixing,Club + YouTube,COMPLETE
+Down South,Bounce,92-98,Brass + Piano + Synth,Energetic + Party,Big Tymers,DS003,Party bouncy,Party + Freestyle,COMPLETE
+Down South,Chopped & Screwed,56-64,Dark Pads + LoFi Piano,Dark + Mellow,DJ Screw,DS004,Dark atmospheric chopped,Chill + Storytelling,COMPLETE
+Down South,Modern Dirty South,140-144,Synth + Strings + Brass,Intense + Hard,Young Dolph,DS005,Aggressive modern southern,YouTube + Club,COMPLETE
+Down South,Memphis-Influenced,73-77,Dark Piano + Organ,Dark + Raw,Three 6 Mafia,DS006,Dark Memphis,Freestyle + Storytelling,COMPLETE
+Down South,Houston-Style,62-68,LoFi Pads + Synths,Chill + Laidback,Z-Ro,DS007,Houston laid-back,Chill + Vibe,COMPLETE
+Down South,Club Dirty South,143-147,Bells + Synth Leads,Party + Energetic,Lil Wayne,DS008,Club energetic,Club + Performance,COMPLETE
+Down South,Slow & Smooth,67-73,Smooth Piano + Strings,Romantic + Smooth,UGK,DS009,Smooth southern romantic,Storytelling + Chill,COMPLETE
+Down South,Pimp Southern,88-92,Synth Pads + Strings,Groovy + Slick,Paul Wall,DS010,Pimp slick,Freestyle + Club,COMPLETE
+Down South,Brick Squad Trap,149-151,Hard Synths + Distorted 808,Intense + Futuristic,Gucci Mane,DS011,Brick squad aggressive,Club + Battle,COMPLETE
+Down South,Coke Rap,83-87,Dark Strings + Piano,Dark + Aggressive,Jeezy,DS012,Dark coke rap,Freestyle + Storytelling,COMPLETE
+Down South,Psychedelic,77-83,Psychedelic Synths + Pads,Mystical + Trippy,Outkast,DS013,Psychedelic experimental,Album + Experimental,WIP
+Down South,Choppa,98-102,Choppa Drums + Synths,Energetic + Chaotic,Three 6 Mafia,DS014,Choppa chaotic,Freestyle + Battle,WIP
+Down South,Crunk,NA,Crunk Synths + Heavy Drums,Party + Hype,Lil Jon,DS015,Heavy compression,Club + Hype,IDEA
+Down South,Trap Psychedelia,NA,Psychedelic Synths + Trap 808,Chaotic + Futuristic,Young Thug,DS016,Psychedelic bitcrusher,Club + Experimental,IDEA
+Memphis,Classic,67-73,Dark Piano + Tape FX,Dark + Raw,Three 6 Mafia,MEM001,Warm vintage,Freestyle,COMPLETE
+Memphis,Phonk,138-142,Cowbell + Distorted Bass,Aggressive + Underground,DJ Smokey,MEM002,Gritty underground,Drift + TikTok,COMPLETE
+Memphis,Horrorcore,70-74,Organ + Choir Samples,Sinister + Horror,Tommy Wright III,MEM003,Dark atmospheric,Storytelling,COMPLETE
+Memphis,Memphis Trap,139-145,Bell + Dark Synth + Strings,Dark + Modern,Key Glock,MEM004,Modern Memphis,YouTube + Club,COMPLETE
+Memphis,LoFi,64-72,Tape Piano + Vinyl Noise,Melancholic + Vintage,Project Pat,MEM005,Warm lo-fi vintage,Chill + Vibe,COMPLETE
+Memphis,Dark Trap,140-144,Dark Synths + Strings,Dark + Intense,Travis Scott,MEM006,Dark trap experimental,Freestyle,IDEA
+R&B,Classic,73-77,Electric Piano + Strings,Smooth + Soulful,Boyz II Men,RNB001,Warm smooth,Chill + Storytelling,COMPLETE
+R&B,Contemporary,78-82,Synth Pads + Guitar,Emotional + Melodic,The Weeknd,RNB002,Contemporary modern,Chill + Club,COMPLETE
+R&B,LoFi,67-73,LoFi Keys + Vinyl Crackle,Calm + Vintage,Frank Ocean,RNB003,Lo-fi vintage,Chill + Study,COMPLETE
+R&B,Trap R&B,88-92,Synth Leads + Bells,Energetic + Modern,Bryson Tiller,RNB004,Modern energetic,YouTube + Club,COMPLETE
+R&B,Neo-Soul,70-74,Electric Piano + Guitar,Relaxed + Soulful,D'Angelo,RNB005,Warm soulful,Chill + Storytelling,COMPLETE
+R&B,Alternative,76-80,Ambient Synths + Pads,Moody + Experimental,Solange,RNB006,Moody experimental,Chill + YouTube,COMPLETE
+R&B,Ballad,63-67,Piano + Strings + Pad,Emotional + Romantic,Alicia Keys,RNB007,Romantic emotional,Chill + Storytelling,COMPLETE
+R&B,Sensual,71-75,Smooth Synths + String Pads,Sensual + Smooth,Usher,RNB008,Sensual smooth,Chill + Club,COMPLETE
+R&B,Golden Era,74-78,Soul Samples + Piano,Nostalgic + Classic,Mariah Carey,RNB009,Classic golden era,Chill + Album,COMPLETE
+R&B,Conscious,72-76,Strings + Piano + Pad,Introspective + Conscious,Erykah Badu,RNB010,Introspective conscious,Storytelling + Album,COMPLETE
+R&B,Smooth Groove,75-79,Funk Piano + Synth,Groovy + Funky,John Legend,RNB011,Groovy smooth,Chill + Club,COMPLETE
+R&B,Fusion,73-77,Jazz + Piano + Modern Synth,Sophisticated + Fusion,Anderson .Paak,RNB012,Sophisticated fusion,Album + Club,COMPLETE
+R&B,Ethereal,67-71,Ambient Strings + Synth Pads,Ethereal + Dreamy,SZA,RNB013,Ethereal dreamy,Chill + Experimental,WIP
+R&B,Bedroom Pop,83-87,Lo-Fi Synths + Vocal Samples,Playful + Youthful,Daniel Caesar,RNB014,Bedroom pop modern,YouTube + Club,WIP
+R&B,Spiritual,NA,Acoustic Strings + Soul Vocals,Spiritual + Soulful,Jhené Aiko,RNB015,Warm spiritual,Meditation + Storytelling,IDEA
+R&B,Future R&B,NA,Contemporary Synths + Vocals,Contemporary + Future,The Weeknd + Frank Ocean,RNB016,Contemporary modern,Album + Experimental,IDEA
+LoFi,Hip Hop,72-78,Piano + Rhodes + Vinyl,Chill + Vintage,J Dilla,LFI001,Warm vintage,Study + Chill,COMPLETE
+LoFi,R&B,68-72,Electric Piano + Pads,Relaxed + Soulful,Frank Ocean,LFI002,Soulful lo-fi,Chill + Storytelling,COMPLETE
+LoFi,Jazz Hop,76-80,Jazz Guitar + Rhodes,Calm + Melodic,Nujabes,LFI003,Warm jazzy,Chill + Study,COMPLETE
+LoFi,Trap,78-82,Pads + Bells + Soft Synth,Chill + Modern,Jinsang,LFI004,LoFi trap modern,YouTube + Chill,COMPLETE
+LoFi,Boom Bap,82-88,Piano + LoFi Drums,Chill + Oldschool,MF DOOM,LFI005,LoFi boom bap,Study + Chill,COMPLETE
+LoFi,Chillhop,70-74,Pads + Vinyl + Piano,Relaxed + Calm,Idealism + Chillhop,LFI006,Ultra-chill lo-fi,Study + Chill,COMPLETE
+LoFi,Soul,68-72,Electric Piano + Guitar,Emotional + Soulful,D'Angelo,LFI007,Warm soulful,Chill + Vibe,COMPLETE
+LoFi,Jazz,75-79,Jazz Instruments + Pads,Sophisticated + Jazzy,Bill Evans,LFI008,Sophisticated jazz,Study + Chill,COMPLETE
+LoFi,Ambient,67-69,Ambient Pads + Vinyl,Meditative + Peaceful,Brian Eno,LFI009,Ultra-minimalist,Meditation + Study,COMPLETE
+LoFi,Synthwave,74-78,Retro Synths + Pads,Nostalgic + Retro,XXYYXX,LFI010,Nostalgic retro,Study + YouTube,COMPLETE
+LoFi,Indie,72-76,Indie Guitar + Pads,Introspective + Indie,Clairo,LFI011,Introspective indie,Study + Chill,COMPLETE
+LoFi,Classical,71-75,Piano + Strings + Pads,Refined + Elegant,Chopin,LFI012,Refined classical,Study + Meditation,COMPLETE
+LoFi,Future,77-81,Future Synths + Pads,Contemporary + Futuristic,Stwo + Shlohmo,LFI013,Future modern,YouTube + Study,WIP
+LoFi,Phonk,80-84,Retro Samples + Vinyl,Groovy + Vintage,DJ Yung Vamp,LFI014,LoFi phonk vintage,YouTube + Club,WIP
+LoFi,Lounge,NA,Smooth Lounge + Pads,Luxurious + Sophisticated,Sade,LFI015,Warm sophisticated,Lounge + Chill,IDEA
+LoFi,Dreampop,NA,Dream Synths + Vocals,Dreamy + Ethereal,Beach House,LFI016,Ethereal dreamy,Study + Dream,IDEA
+North Coast,Classic Midwest Boom Bap,86-90,Piano + Sample Loops,Chill + Oldschool,Common,NC001,Warm vintage,Freestyle + Storytelling,COMPLETE
+North Coast,Midwest Trap,138-142,Synth Leads + Bells + Pads,Aggressive + Club,Kanye West,NC002,Aggressive modern,Club + YouTube,COMPLETE
+North Coast,Chopper,149-151,Piano + Strings + Dark Synths,Intense + Energetic,Twista,NC003,High-energy chopper,Freestyle + Battle,COMPLETE
+North Coast,LoFi Midwest,82-88,LoFi Keys + Vinyl,Chill + Vintage,J Dilla,NC004,Lo-fi vintage,Chill + Study,COMPLETE
+North Coast,Soulful Midwest,88-92,Soul Samples + Vocal Chops,Emotional + Melodic,Common + Slum Village,NC005,Warm soulful,Storytelling + Chill,COMPLETE
+North Coast,Modern,93-97,Piano + Synth Leads + Strings,Energetic + Modern,Logic,NC006,Modern energetic,Club + YouTube,COMPLETE
+North Coast,Underground,90-94,Dark Piano + Strings,Dark + Raw,Bone Thugs-N-Harmony,NC007,Dark atmospheric,Freestyle + Storytelling,COMPLETE
+North Coast,Conscious,86-90,Strings + Piano + Pad,Introspective + Conscious,Common + Atmosphere,NC008,Introspective conscious,Storytelling + Album,COMPLETE
+North Coast,Golden Era,86-92,Sample Loop + Vinyl Crackle,Nostalgic + Classic,The Roots,NC009,Classic golden era,Freestyle + Album,COMPLETE
+North Coast,Spiritual,84-88,Acoustic Strings + Flute,Spiritual + Soulful,Mos Def,NC010,Spiritual soulful,Storytelling + Meditation,COMPLETE
+North Coast,Industrial,94-98,Distorted Synths + Brass,Intense + Street,Kanye West,NC011,Industrial aggressive,Freestyle + Battle,COMPLETE
+North Coast,Fusion,89-93,Jazz + Piano + Modern Synth,Sophisticated + Fusion,The Roots + Logic,NC012,Sophisticated fusion,Album + Club,COMPLETE
+North Coast,Detroit Techno,92-96,Electronic Synths + Piano,Hypnotic + Futuristic,Dilla + Carl Craig,NC013,Detroit electronic,Club + Experimental,WIP
+North Coast,Chicago House Trap,128-132,House Piano + Trap 808s,Dancefloor + Modern,Kanye West + Larry Heard,NC014,Chicago house,Club + Dancefloor,WIP
+North Coast,Spiritual Jazz,NA,Jazz Strings + Soul Piano,Soulful + Jazz,The Roots + Mos Def,NC015,Warm soul jazz,Album + Meditation,IDEA
+North Coast,Neo-Midwest,NA,Contemporary Synths + Strings,Contemporary + Future,Kanye West + Flying Lotus,NC016,Contemporary modern,Album + Experimental,IDEA
